@@ -51,6 +51,8 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP")
     hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd("waybar & hyprpaper")
+    hl.exec_cmd("/usr/bin/kwalletd6 &")
+    hl.exec_cmd("swaync")
 end)
 
 
