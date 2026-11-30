@@ -63,6 +63,8 @@ that is not derivable from the repo.
 2. Install official packages with `scripts/bootstrap.sh` (`rsync` is a sync
    dependency and is already in the list).
 3. Push the tracked config with `scripts/install.sh`.
+4. Root-owned `tmpfiles.d` entries are picked up at boot; to apply one now, run
+   `sudo systemd-tmpfiles --create /etc/tmpfiles.d/<name>.conf`.
 
 The explicit package list includes user-space bootstrap dependencies as well,
 such as `unzip` for Neovim's Mason tool installation flow.

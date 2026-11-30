@@ -48,3 +48,4 @@ etc/vconsole.conf    /etc/vconsole.conf        root
 etc/hostname         /etc/hostname             root
 etc/hosts            /etc/hosts                root
 etc/default/grub     /etc/default/grub         root
+etc/tmpfiles.d/games.conf  /etc/tmpfiles.d/games.conf  root
